@@ -1,4 +1,4 @@
-# 🎨 Mock-Ups
+# Mock-Ups
 
 Los siguientes mock-ups representan las principales interfaces propuestas para el Gestor de Notas Académicas.
 
