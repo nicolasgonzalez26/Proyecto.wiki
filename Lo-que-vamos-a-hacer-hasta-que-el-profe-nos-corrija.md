@@ -20,7 +20,6 @@ En esta Wiki se encuentra la documentación correspondiente al proyecto:
 - [Requisitos](Requisitos)
 - [Historias de Usuario](Historias-de-Usuario)
 - [Mock-Ups](Mock-Ups)
-- [Actas de Reuniones](Actas-de-Reuniones)
 
 ## Usuarios
 
