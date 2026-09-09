@@ -1,18 +1,18 @@
-# 📚 Gestor de Notas Académicas
+# Gestor de Notas Académicas
 
 Bienvenido a la documentación del proyecto **Gestor de Notas Académicas**.
 
-## 📌 Descripción
+## Descripción
 
 El Gestor de Notas Académicas es un sistema web diseñado para facilitar el registro, actualización, consulta y administración de las calificaciones de los estudiantes.
 
 El sistema busca centralizar la información académica para reducir errores, facilitar las consultas y permitir un seguimiento organizado del rendimiento académico.
 
-## 🎯 Objetivo
+## Objetivo
 
 Desarrollar un sistema web que permita gestionar de manera organizada, segura y eficiente las calificaciones académicas de los estudiantes.
 
-## 📂 Documentación
+## Documentación
 
 En esta Wiki se encuentra la documentación correspondiente al proyecto:
 
@@ -20,9 +20,8 @@ En esta Wiki se encuentra la documentación correspondiente al proyecto:
 - [Requisitos](Requisitos)
 - [Historias de Usuario](Historias-de-Usuario)
 - [Mock-Ups](Mock-Ups)
-- [Actas de Reuniones](Actas-de-Reuniones)
 
-## 👥 Usuarios
+## Usuarios
 
 El sistema contempla los siguientes usuarios:
 
@@ -30,7 +29,7 @@ El sistema contempla los siguientes usuarios:
 - Docente
 - Estudiante
 
-## 📅 Avance
+## Avance
 
 **Avance 1 — Semana 7**
 
@@ -40,4 +39,3 @@ Incluye:
 - Requisitos
 - Historias de usuario
 - Mock-ups
-- Actas de reuniones
