@@ -1,4 +1,4 @@
-# 📚 Gestor de Notas Académicas
+# Gestor de Notas Académicas
 
 ## Nuevo enfoque: Gestión de la sábana de notas para docentes
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 Descripción
+## Descripción
 
 El **Gestor de Notas Académicas** es un sistema web orientado principalmente a docentes, cuyo objetivo es facilitar la gestión de las calificaciones de los estudiantes pertenecientes a diferentes grupos académicos.
 
@@ -16,7 +16,7 @@ El estudiante tendrá un acceso limitado y únicamente podrá consultar su propi
 
 ---
 
-## 🎯 Enfoque principal
+## Enfoque principal
 
 El funcionamiento principal del sistema se centra en:
 
@@ -32,7 +32,7 @@ A partir de este flujo se podrán realizar acciones complementarias como:
 
 ---
 
-## 👨‍🏫 Usuario principal
+## Usuario principal
 
 El **profesor** es el usuario principal del sistema.
 
@@ -50,7 +50,7 @@ Podrá:
 
 ---
 
-## 👨‍🎓 Usuario secundario
+## Usuario secundario
 
 El estudiante tendrá acceso limitado al sistema.
 
@@ -64,7 +64,7 @@ El estudiante **no podrá modificar calificaciones ni consultar las notas de otr
 
 ---
 
-## 📖 Documentación
+## Documentación
 
 - [Documentación del Proyecto](Documentacion-del-Proyecto)
 - [Requisitos](Requisitos)
@@ -75,7 +75,7 @@ El estudiante **no podrá modificar calificaciones ni consultar las notas de otr
 
 ---
 
-## 📊 Módulo principal
+## Módulo principal
 
 ### Sábana de notas
 
@@ -92,7 +92,7 @@ Ejemplo:
 
 ---
 
-## 📌 Prioridades del proyecto
+## Prioridades del proyecto
 
 1. Gestión de grupos.
 2. Gestión de estudiantes.
