@@ -1,4 +1,4 @@
-# 👤 Historias de Usuario
+# Historias de Usuario
 
 ## HU-01 — Crear grupo
 
@@ -169,54 +169,57 @@
 - Los indicadores sirven como apoyo al seguimiento académico.
 
 **Prioridad:** Media
-HU-10 — Crear actividad de evaluación
 
-Como: Profesor
+##HU-10 — Crear actividad de evaluación
 
-Quiero: Crear actividades o evaluaciones dentro de un grupo
+**Como**: Profesor
 
-Para: Organizar las diferentes calificaciones que harán parte de la sábana de notas.
+**Quiero**: Crear actividades o evaluaciones dentro de un grupo
 
-Criterios de aceptación
-El profesor puede seleccionar un grupo.
-El profesor puede crear una actividad.
-La actividad debe tener un nombre.
-La actividad queda asociada al grupo seleccionado.
-La actividad aparece como una columna en la sábana de notas.
-El profesor puede consultar las actividades creadas.
+**Para**: Organizar las diferentes actividades que serán calificadas y agregarlas a la sábana de notas.
 
-Prioridad: Alta
+##Criterios de aceptación:
 
-HU-11 — Consultar historial de calificaciones
+- El profesor puede crear una actividad para un grupo.
+- La actividad debe tener un nombre.
+- El profesor puede establecer el porcentaje o valor de la actividad.
+- La actividad creada debe aparecer como una columna en la sábana de notas.
+- Solo el profesor puede crear o modificar las actividades.
 
-Como: Profesor
+**Prioridad**: Alta
 
-Quiero: Consultar el historial de modificaciones de una calificación
+##HU-11 — Consultar historial de calificaciones
 
-Para: Saber cuándo y qué cambios se realizaron en las notas de los estudiantes.
+**Como**: Profesor
 
-Criterios de aceptación
-El profesor puede consultar el historial de una calificación.
-El sistema muestra la calificación anterior.
-El sistema muestra la nueva calificación.
-El sistema registra la fecha de modificación.
-El sistema identifica al usuario que realizó el cambio.
+**Quiero**: Consultar el historial de modificaciones de una calificación
 
-Prioridad: Media
+**Para**: Saber cuándo y qué cambios se realizaron en las notas de los estudiantes.
 
-HU-12 — Exportar sábana de notas
+##Criterios de aceptación
 
-Como: Profesor
+-El profesor puede consultar el historial de una calificación.
+-El sistema muestra la calificación anterior.
+-El sistema muestra la nueva calificación.
+-El sistema registra la fecha de modificación.
+-El sistema identifica al usuario que realizó el cambio.
 
-Quiero: Exportar la sábana de notas de un grupo
+**Prioridad**: Media
 
-Para: Tener una copia de las calificaciones y poder utilizarla como soporte académico.
+##HU-12 — Exportar sábana de notas
 
-Criterios de aceptación
-El profesor puede seleccionar un grupo.
-El sistema muestra la sábana de notas antes de exportarla.
-El profesor puede solicitar la exportación.
-El archivo contiene los estudiantes y sus respectivas calificaciones.
-El archivo incluye los promedios calculados.
+**Como**: Profesor
 
-Prioridad: Media
+**Quiero**: Exportar la sábana de notas de un grupo
+
+**Para**: Tener una copia de las calificaciones y poder utilizarla como soporte académico.
+
+##Criterios de aceptación
+
+-El profesor puede seleccionar un grupo.
+-El sistema muestra la sábana de notas antes de exportarla.
+-El profesor puede solicitar la exportación.
+-El archivo contiene los estudiantes y sus respectivas calificaciones.
+-El archivo incluye los promedios calculados.
+
+**Prioridad**: Media
