@@ -1,4 +1,4 @@
-# 📝 Requisitos del Sistema
+# Requisitos del Sistema
 
 ## Requisitos funcionales
 
