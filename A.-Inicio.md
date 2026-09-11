@@ -2,7 +2,7 @@
 
 ## Nuevo enfoque: Gestión de la sábana de notas para docentes
 
-**Avance 1 — Semana 7**
+**Nicolás Gonzalez, Nicolás Vera, Juan Sosa**
 
 ---
 
