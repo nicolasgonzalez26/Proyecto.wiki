@@ -170,15 +170,15 @@
 
 **Prioridad:** Media
 
-##HU-10 — Crear actividad de evaluación
+## HU-10 — Crear actividad de evaluación
 
-**Como**: Profesor
+**Como:** Profesor
 
-**Quiero**: Crear actividades o evaluaciones dentro de un grupo
+**Quiero:** Crear actividades o evaluaciones dentro de un grupo
 
-**Para**: Organizar las diferentes actividades que serán calificadas y agregarlas a la sábana de notas.
+**Para:** Organizar las diferentes actividades que serán calificadas y agregarlas a la sábana de notas.
 
-##Criterios de aceptación:
+### Criterios de aceptación
 
 - El profesor puede crear una actividad para un grupo.
 - La actividad debe tener un nombre.
@@ -186,17 +186,17 @@
 - La actividad creada debe aparecer como una columna en la sábana de notas.
 - Solo el profesor puede crear o modificar las actividades.
 
-**Prioridad**: Alta
+**Prioridad:** Alta
 
-##HU-11 — Consultar historial de calificaciones
+## HU-11 — Consultar historial de calificaciones
 
-**Como**: Profesor
+**Como:** Profesor
 
-**Quiero**: Consultar el historial de modificaciones de una calificación
+**Quiero:** Consultar el historial de modificaciones de una calificación
 
-**Para**: Saber cuándo y qué cambios se realizaron en las notas de los estudiantes.
+**Para:** Saber cuándo y qué cambios se realizaron en las notas de los estudiantes.
 
-##Criterios de aceptación
+### Criterios de aceptación
 
 -El profesor puede consultar el historial de una calificación.
 -El sistema muestra la calificación anterior.
@@ -204,17 +204,17 @@
 -El sistema registra la fecha de modificación.
 -El sistema identifica al usuario que realizó el cambio.
 
-**Prioridad**: Media
+**Prioridad:** Media
 
-##HU-12 — Exportar sábana de notas
+## HU-12 — Exportar sábana de notas
 
-**Como**: Profesor
+**Como:** Profesor
 
-**Quiero**: Exportar la sábana de notas de un grupo
+**Quiero:** Exportar la sábana de notas de un grupo
 
-**Para**: Tener una copia de las calificaciones y poder utilizarla como soporte académico.
+**Para:** Tener una copia de las calificaciones y poder utilizarla como soporte académico.
 
-##Criterios de aceptación
+### Criterios de aceptación
 
 -El profesor puede seleccionar un grupo.
 -El sistema muestra la sábana de notas antes de exportarla.
@@ -222,4 +222,4 @@
 -El archivo contiene los estudiantes y sus respectivas calificaciones.
 -El archivo incluye los promedios calculados.
 
-**Prioridad**: Media
+**Prioridad:** Media
