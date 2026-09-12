@@ -66,7 +66,7 @@ El estudiante **no podrá modificar calificaciones ni consultar las notas de otr
 
 ## Documentación
 
-- [Documentación del Proyecto](Documentacion-del-Proyecto)
+- [Documentación del Proyecto](Documentación-del-Proyecto)
 - [Requisitos](Requisitos)
 - [Historias de Usuario](Historias-de-Usuario)
 - [Mock-Ups](Mock-Ups)
